@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitwan Grand Lodge - Luxury Hotel in Chitwan</title>
+    <link rel="stylesheet" href="hotel-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Chitwan Grand Lodge</h2>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#rooms" class="nav-link">Rooms</a>
+                <a href="#dining" class="nav-link">Dining</a>
+                <a href="#amenities" class="nav-link">Amenities</a>
+                <a href="#booking" class="nav-link">Book Now</a>
+                <a href="tel:+9779856781234" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1582719508461-905c673774a4?w=1920&h=1080&fit=crop" alt="Luxury Resort">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Experience Luxury Stay</h1>
+                <p>Book your perfect getaway in the heart of Chitwan</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary">Book Now</a>
+                    <a href="https://wa.me/9779856781234?text=I'm interested in booking a room at Chitwan Grand Lodge" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-whatsapp"></i> Contact via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Booking -->
+    <section class="quick-booking" id="booking">
+        <div class="container">
+            <div class="booking-form">
+                <h3>Check Availability</h3>
+                <form class="booking-grid">
+                    <div class="form-group">
+                        <label for="checkin">Check-in Date</label>
+                        <input type="date" id="checkin" name="checkin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout">Check-out Date</label>
+                        <input type="date" id="checkout" name="checkout" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Guests</label>
+                        <select id="guests" name="guests">
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="room-type">Room Type</label>
+                        <select id="room-type" name="room-type">
+                            <option value="">All Rooms</option>
+                            <option value="deluxe">Deluxe Room</option>
+                            <option value="suite">Executive Suite</option>
+                            <option value="presidential">Presidential Suite</option>
+                        </select>
+                    </div>
+                    <div class="form-group form-submit">
+                        <button type="submit" class="btn btn-primary">Check Availability</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms & Suites -->
+    <section class="rooms" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2>Luxury Rooms & Suites</h2>
+                <p>Experience comfort and elegance in our carefully designed accommodations</p>
+            </div>
+            <div class="rooms-grid">
+                <!-- Deluxe Room -->
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1611892440507-649d716a6765?w=600&h=400&fit=crop" alt="Deluxe Room">
+                        <div class="room-price">
+                            <span class="price">₹8,500</span>
+                            <span class="per-night">per night</span>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Room</h3>
+                        <p class="room-description">
+                            Spacious room with king-sized bed, private balcony overlooking the gardens, 
+                            and modern amenities for a comfortable stay.
+                        </p>
+                        <div class="room-features">
+                            <ul>
+                                <li><i class="fas fa-bed"></i> King Size Bed</li>
+                                <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                                <li><i class="fas fa-tv"></i> Smart TV</li>
+                                <li><i class="fas fa-coffee"></i> Coffee Maker</li>
+                            </ul>
+                        </div>
+                        <div class="room-actions">
+                            <a href="#booking" class="btn btn-primary">Book This Room</a>
+                            <a href="tel:+9779856781234" class="btn btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Executive Suite -->
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&h=400&fit=crop" alt="Executive Suite">
+                        <div class="room-price">
+                            <span class="price">₹15,000</span>
+                            <span class="per-night">per night</span>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Executive Suite</h3>
+                        <p class="room-description">
+                            Luxurious suite with separate living area, premium furnishings, and 
+                            panoramic views of the surrounding landscape.
+                        </p>
+                        <div class="room-features">
+                            <ul>
+                                <li><i class="fas fa-bed"></i> King Size Bed</li>
+                                <li><i class="fas fa-couch"></i> Living Area</li>
+                                <li><i class="fas fa-bath"></i> Jacuzzi</li>
+                                <li><i class="fas fa-wine-glass"></i> Mini Bar</li>
+                            </ul>
+                        </div>
+                        <div class="room-actions">
+                            <a href="#booking" class="btn btn-primary">Book This Suite</a>
+                            <a href="tel:+9779856781234" class="btn btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Presidential Suite -->
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1590490360272-9e6e5c929328?w=600&h=400&fit=crop" alt="Presidential Suite">
+                        <div class="room-price">
+                            <span class="price">₹25,000</span>
+                            <span class="per-night">per night</span>
+                        </div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Presidential Suite</h3>
+                        <p class="room-description">
+                            Ultimate luxury with private pool, personal butler service, and 
+                            exclusive access to our premium facilities.
+                        </p>
+                        <div class="room-features">
+                            <ul>
+                                <li><i class="fas fa-swimming-pool"></i> Private Pool</li>
+                                <li><i class="fas fa-user-tie"></i> Butler Service</li>
+                                <li><i class="fas fa-utensils"></i> Dining Area</li>
+                                <li><i class="fas fa-spa"></i> Spa Access</li>
+                            </ul>
+                        </div>
+                        <div class="room-actions">
+                            <a href="#booking" class="btn btn-primary">Book This Suite</a>
+                            <a href="tel:+9779856781234" class="btn btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Experience -->
+    <section class="dining" id="dining">
+        <div class="container">
+            <div class="section-header">
+                <h2>Exceptional Dining</h2>
+                <p>Savor culinary delights at our premium restaurants</p>
+            </div>
+            <div class="dining-grid">
+                <!-- Main Restaurant -->
+                <div class="dining-card">
+                    <div class="dining-image">
+                        <img src="https://images.unsplash.com/photo-1414235070422-80a00df2c89d?w=600&h=400&fit=crop" alt="Main Restaurant">
+                    </div>
+                    <div class="dining-content">
+                        <h3>The Royal Restaurant</h3>
+                        <p>Multi-cuisine fine dining restaurant serving authentic Nepali, Indian, and international delicacies in an elegant setting.</p>
+                        <div class="dining-info">
+                            <span><i class="fas fa-clock"></i> 6:30 AM - 10:30 PM</span>
+                            <span><i class="fas fa-utensils"></i> Fine Dining</span>
+                        </div>
+                        <a href="#booking" class="btn btn-secondary">Reserve Table</a>
+                    </div>
+                </div>
+
+                <!-- Coffee Shop -->
+                <div class="dining-card">
+                    <div class="dining-image">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=400&fit=crop" alt="Coffee Shop">
+                    </div>
+                    <div class="dining-content">
+                        <h3>Mountain View Café</h3>
+                        <p>Cozy coffee shop offering premium beverages, light snacks, and freshly baked goods with scenic mountain views.</p>
+                        <div class="dining-info">
+                            <span><i class="fas fa-clock"></i> 7:00 AM - 8:00 PM</span>
+                            <span><i class="fas fa-coffee"></i> Café</span>
+                        </div>
+                        <a href="#booking" class="btn btn-secondary">Visit Café</a>
+                    </div>
+                </div>
+
+                <!-- Bar -->
+                <div class="dining-card">
+                    <div class="dining-image">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&h=400&fit=crop" alt="Bar">
+                    </div>
+                    <div class="dining-content">
+                        <h3>The Safari Bar</h3>
+                        <p>Sophisticated lounge bar offering premium spirits, signature cocktails, and live music in a relaxed atmosphere.</p>
+                        <div class="dining-info">
+                            <span><i class="fas fa-clock"></i> 4:00 PM - 12:00 AM</span>
+                            <span><i class="fas fa-cocktail"></i> Bar & Lounge</span>
+                        </div>
+                        <a href="#booking" class="btn btn-secondary">Reserve Table</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotel Amenities -->
+    <section class="amenities" id="amenities">
+        <div class="container">
+            <div class="section-header">
+                <h2>Premium Amenities</h2>
+                <p>Everything you need for a perfect stay</p>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <div class="amenity-image">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&h=400&fit=crop" alt="Swimming Pool">
+                    </div>
+                    <div class="amenity-content">
+                        <h3>Infinity Pool</h3>
+                        <p>Olympic-sized infinity pool with stunning views of the surrounding landscape</p>
+                    </div>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-image">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&h=400&fit=crop" alt="Spa">
+                    </div>
+                    <div class="amenity-content">
+                        <h3>Luxury Spa</h3>
+                        <p>Full-service spa offering traditional and modern wellness treatments</p>
+                    </div>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-image">
+                        <img src="https://images.unsplash.com/photo-1469438340095-233a9ba177a6?w=600&h=400&fit=crop" alt="Fitness Center">
+                    </div>
+                    <div class="amenity-content">
+                        <h3>Fitness Center</h3>
+                        <p>State-of-the-art gym with modern equipment and personal trainers</p>
+                    </div>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-image">
+                        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600&h=400&fit=crop" alt="Conference Hall">
+                    </div>
+                    <div class="amenity-content">
+                        <h3>Conference Facilities</h3>
+                        <p>Modern conference rooms and event spaces for business meetings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hotel Gallery</h2>
+                <p>Experience the luxury of Chitwan Grand Lodge</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=600&fit=crop" alt="Hotel Exterior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551886535-32ec50a694e2?w=600&h=600&fit=crop" alt="Lobby">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=600&h=600&fit=crop" alt="Garden View">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1582719508461-905c673774a4?w=600&h=600&fit=crop" alt="Resort View">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=600&h=600&fit=crop" alt="Luxury Room">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1520250498154-5029a426b4a9?w=600&h=600&fit=crop" alt="Dining Area">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="contact-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready for Your Luxury Stay?</h2>
+                <p>Contact us today for special offers and personalized service</p>
+                <div class="cta-buttons">
+                    <a href="tel:+9779856781234" class="btn btn-primary">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/9779856781234?text=I'm interested in booking a room at Chitwan Grand Lodge" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="mailto:info@chitwangrandlodge.com" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Chitwan Grand Lodge</h3>
+                    <p>Experience luxury in the heart of Chitwan with world-class amenities and exceptional service.</p>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> +977 985 678 1234</p>
+                        <p><i class="fas fa-envelope"></i> info@chitwangrandlodge.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Chitwan, Nepal</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#rooms">Rooms & Suites</a></li>
+                        <li><a href="#dining">Dining</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Chitwan Grand Lodge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="hotel-script.js"></script>
+</body>
+</html>
